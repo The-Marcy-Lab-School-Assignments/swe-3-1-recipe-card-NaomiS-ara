@@ -14,3 +14,26 @@ img {
 }
 
 /* Add your CSS below */
+
+body {
+    background-color: antiquewhite;
+    color:black
+}
+
+figure {
+    max-width: 300px;
+}
+
+img {
+    width: 100%;
+}
+
+/* Add these */
+  font-family: Helvetica, Arial, sans-serif;
+  line-height: 1.5;     /* spacing between lines */
+  text-align: center;   /* left, center, right, justify */
+}
+
+h1 {
+  font-size: 3rem;      /* size of text */
+}
